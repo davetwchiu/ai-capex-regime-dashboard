@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-27",
-  "last_updated_utc": "2026-11-28T04:47:53.044941+00:00",
+  "date": "2026-11-30",
+  "last_updated_utc": "2026-12-01T11:57:43.382372+00:00",
   "market_read": "Market signals are mixed, showing cross-currents between hardware bottlenecks and platform ROI confidence. Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
   "data_health": {
     "status": "OK",
@@ -11,13 +11,13 @@
     "failed_tickers": [],
     "core_tickers_ok": true,
     "core_missing_tickers": [],
-    "latest_trading_date": "2026-11-27",
-    "last_updated_utc": "2026-11-28T04:47:53.044941+00:00",
+    "latest_trading_date": "2026-11-30",
+    "last_updated_utc": "2026-12-01T11:57:43.382372+00:00",
     "is_stale": false,
     "message": "Data retrieval OK. 34 of 34 tickers retrieved. Core tickers available."
   },
   "data_freshness": {
-    "latest_trading_date": "2026-11-27",
+    "latest_trading_date": "2026-11-30",
     "calendar_age_days": 1,
     "is_stale": false
   },
@@ -27,7 +27,7 @@
     "code": "D",
     "name": "CAPEX Bubble Fear"
   },
-  "confidence": "Medium",
+  "confidence": "Low",
   "interpretation": {
     "plain_english": "The hard regime is mixed, but the closest profile is D. This means the model does not see a clean regime break, but the current pattern most resembles CAPEX Bubble Fear. The market is pricing rising AI CAPEX bubble concern: demand confirmation is weak, bottleneck leadership is fading, stress is high, and breadth is poor. Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
     "why": [
@@ -52,26 +52,26 @@
   ],
   "scores": {
     "demand": 58.3,
-    "bottleneck": 46.0,
-    "substitution": 66.6,
-    "stress": 93.9,
-    "breadth": 23.2
+    "bottleneck": 48.2,
+    "substitution": 72.8,
+    "stress": 93.4,
+    "breadth": 29.5
   },
   "key_ratios": {
-    "NVDA_QQQ_20D": -20.57,
-    "TSM_SMH_20D": 3.48,
-    "AVGO_NVDA_20D": 20.1,
-    "HYG_LQD_20D": -0.91
+    "NVDA_QQQ_20D": -20.77,
+    "TSM_SMH_20D": 3.99,
+    "AVGO_NVDA_20D": 24.91,
+    "HYG_LQD_20D": -0.63
   },
   "warnings": [],
-  "core_confidence": "Medium",
+  "core_confidence": "Low",
   "funding_confirmation": {
     "status": "PARTIAL",
-    "core_confidence": "Medium",
-    "adjusted_confidence": "Medium",
+    "core_confidence": "Low",
+    "adjusted_confidence": "Low",
     "confidence_action": "unchanged",
     "is_stale": true,
-    "age_days": 4.0,
+    "age_days": 7.3,
     "source_as_of": "2026-11-24T04:41:02+00:00",
     "sync_status": "ok",
     "summary": "Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
