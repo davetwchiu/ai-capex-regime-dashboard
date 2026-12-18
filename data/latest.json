@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "last_updated_utc": "2026-12-17T03:21:51.372802+00:00",
+  "date": "2026-12-17",
+  "last_updated_utc": "2026-12-18T02:31:25.413646+00:00",
   "market_read": "Market signals are mixed, showing cross-currents between hardware bottlenecks and platform ROI confidence. Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
   "data_health": {
     "status": "OK",
@@ -11,13 +11,13 @@
     "failed_tickers": [],
     "core_tickers_ok": true,
     "core_missing_tickers": [],
-    "latest_trading_date": "2026-12-16",
-    "last_updated_utc": "2026-12-17T03:21:51.372802+00:00",
+    "latest_trading_date": "2026-12-17",
+    "last_updated_utc": "2026-12-18T02:31:25.413646+00:00",
     "is_stale": false,
     "message": "Data retrieval OK. 34 of 34 tickers retrieved. Core tickers available."
   },
   "data_freshness": {
-    "latest_trading_date": "2026-12-16",
+    "latest_trading_date": "2026-12-17",
     "calendar_age_days": 1,
     "is_stale": false
   },
@@ -27,7 +27,7 @@
     "code": "C",
     "name": "Hardware Late-Cycle Squeeze"
   },
-  "confidence": "Medium",
+  "confidence": "Low",
   "interpretation": {
     "plain_english": "The hard regime is mixed, but the closest profile is C. This means the model does not see a clean regime break, but the current pattern most resembles Hardware Late-Cycle Squeeze. The market may be entering a more fragile late-cycle setup: hardware bottleneck stocks remain strong, but platform demand confirmation is weakening and stress is rising. Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
     "why": [
@@ -50,27 +50,27 @@
     }
   ],
   "scores": {
-    "demand": 53.0,
-    "bottleneck": 59.6,
-    "substitution": 79.3,
-    "stress": 87.4,
-    "breadth": 43.8
+    "demand": 51.9,
+    "bottleneck": 55.8,
+    "substitution": 73.7,
+    "stress": 92.8,
+    "breadth": 42.9
   },
   "key_ratios": {
-    "NVDA_QQQ_20D": -17.83,
-    "TSM_SMH_20D": -0.98,
-    "AVGO_NVDA_20D": 26.16,
-    "HYG_LQD_20D": -1.52
+    "NVDA_QQQ_20D": -9.79,
+    "TSM_SMH_20D": -3.13,
+    "AVGO_NVDA_20D": 18.48,
+    "HYG_LQD_20D": -0.71
   },
   "warnings": [],
-  "core_confidence": "Medium",
+  "core_confidence": "Low",
   "funding_confirmation": {
     "status": "PARTIAL",
-    "core_confidence": "Medium",
-    "adjusted_confidence": "Medium",
+    "core_confidence": "Low",
+    "adjusted_confidence": "Low",
     "confidence_action": "unchanged",
     "is_stale": true,
-    "age_days": 22.9,
+    "age_days": 23.9,
     "source_as_of": "2026-11-24T04:41:02+00:00",
     "sync_status": "ok",
     "summary": "Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
