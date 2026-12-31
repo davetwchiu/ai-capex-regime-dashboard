@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
-  "last_updated_utc": "2026-12-30T03:35:13.868233+00:00",
-  "market_read": "Market signals are mixed, showing cross-currents between hardware bottlenecks and platform ROI confidence. TSM underperformance weakens foundry confirmation. Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
+  "date": "2026-12-30",
+  "last_updated_utc": "2026-12-31T03:46:06.443850+00:00",
+  "market_read": "Market signals are mixed, showing cross-currents between hardware bottlenecks and platform ROI confidence. Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
   "data_health": {
     "status": "OK",
     "source": "yfinance",
@@ -11,13 +11,13 @@
     "failed_tickers": [],
     "core_tickers_ok": true,
     "core_missing_tickers": [],
-    "latest_trading_date": "2026-12-29",
-    "last_updated_utc": "2026-12-30T03:35:13.868233+00:00",
+    "latest_trading_date": "2026-12-30",
+    "last_updated_utc": "2026-12-31T03:46:06.443850+00:00",
     "is_stale": false,
     "message": "Data retrieval OK. 34 of 34 tickers retrieved. Core tickers available."
   },
   "data_freshness": {
-    "latest_trading_date": "2026-12-29",
+    "latest_trading_date": "2026-12-30",
     "calendar_age_days": 1,
     "is_stale": false
   },
@@ -44,28 +44,23 @@
   },
   "divergence_warnings": [
     {
-      "type": "TSM_Underperformance",
-      "severity": "medium",
-      "message": "TSM is underperforming SMH over 20D, suggesting foundry leadership is not confirming broader semiconductor strength."
-    },
-    {
       "type": "Funding_Data_Stale",
       "severity": "medium",
       "message": "Funding confirmation data is stale or unavailable; the market regime remains price-led."
     }
   ],
   "scores": {
-    "demand": 52.7,
-    "bottleneck": 59.8,
-    "substitution": 76.8,
-    "stress": 72.0,
-    "breadth": 48.2
+    "demand": 53.2,
+    "bottleneck": 59.6,
+    "substitution": 77.4,
+    "stress": 88.6,
+    "breadth": 46.4
   },
   "key_ratios": {
-    "NVDA_QQQ_20D": -10.7,
-    "TSM_SMH_20D": -5.09,
-    "AVGO_NVDA_20D": 30.95,
-    "HYG_LQD_20D": 0.91
+    "NVDA_QQQ_20D": -12.74,
+    "TSM_SMH_20D": -3.35,
+    "AVGO_NVDA_20D": 28.0,
+    "HYG_LQD_20D": 0.07
   },
   "warnings": [],
   "core_confidence": "Medium",
@@ -75,7 +70,7 @@
     "adjusted_confidence": "Medium",
     "confidence_action": "unchanged",
     "is_stale": true,
-    "age_days": 36.0,
+    "age_days": 37.0,
     "source_as_of": "2026-11-24T04:41:02+00:00",
     "sync_status": "ok",
     "summary": "Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
