@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "last_updated_utc": "2027-01-01T03:53:01.189174+00:00",
+  "last_updated_utc": "2027-01-02T03:33:41.285940+00:00",
   "market_read": "Market signals are mixed, showing cross-currents between hardware bottlenecks and platform ROI confidence. Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
   "data_health": {
     "status": "OK",
@@ -12,13 +12,13 @@
     "core_tickers_ok": true,
     "core_missing_tickers": [],
     "latest_trading_date": "2026-12-31",
-    "last_updated_utc": "2027-01-01T03:53:01.189174+00:00",
+    "last_updated_utc": "2027-01-02T03:33:41.285940+00:00",
     "is_stale": false,
     "message": "Data retrieval OK. 34 of 34 tickers retrieved. Core tickers available."
   },
   "data_freshness": {
     "latest_trading_date": "2026-12-31",
-    "calendar_age_days": 1,
+    "calendar_age_days": 2,
     "is_stale": false
   },
   "regime": "Mixed / Transition",
@@ -70,7 +70,7 @@
     "adjusted_confidence": "Low",
     "confidence_action": "unchanged",
     "is_stale": true,
-    "age_days": 38.0,
+    "age_days": 39.0,
     "source_as_of": "2026-11-24T04:41:02+00:00",
     "sync_status": "ok",
     "summary": "Funding confirmation is partial: fringe borrowers are weaker, but broad hyperscaler credit has not fully deteriorated.",
